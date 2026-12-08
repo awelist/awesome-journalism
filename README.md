@@ -78,6 +78,7 @@ Journalism is essential for democracy, holding power to account, and informing t
 - [PolitiFact](https://www.politifact.com/) – Fact-checks political statements and claims.
 - [FactCheck.org](https://www.factcheck.org/) – Nonprofit project of the Annenberg Public Policy Center.
 - [Google Fact Check Explorer](https://toolbox.google.com/factcheck/explorer) – Search tool for fact-checks from trusted sources.
+- [misquote](https://github.com/Paulneumanndev/misquote) – Open-source command-line tool that checks every quotation in a draft word for word against source documents and flags altered or untraceable quotes.
 
 ## Legal & Safety Resources
 
