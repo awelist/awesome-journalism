@@ -75,6 +75,7 @@ Journalism is essential for democracy, holding power to account, and informing t
 ## Fact-Checking & Verification
 
 - [Snopes](https://www.snopes.com/) – Debunks myths, misinformation, and urban legends.
+- [MyOSINT Username Search Research](https://www.myosintapp.com/research/) – Recorded examples, methods, and downloadable data for verifying public profile leads, including a classroom exercise on ambiguous HTTP responses.
 - [PolitiFact](https://www.politifact.com/) – Fact-checks political statements and claims.
 - [FactCheck.org](https://www.factcheck.org/) – Nonprofit project of the Annenberg Public Policy Center.
 - [Google Fact Check Explorer](https://toolbox.google.com/factcheck/explorer) – Search tool for fact-checks from trusted sources.
