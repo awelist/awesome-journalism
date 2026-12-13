@@ -79,6 +79,7 @@ Journalism is essential for democracy, holding power to account, and informing t
 - [PolitiFact](https://www.politifact.com/) – Fact-checks political statements and claims.
 - [FactCheck.org](https://www.factcheck.org/) – Nonprofit project of the Annenberg Public Policy Center.
 - [Google Fact Check Explorer](https://toolbox.google.com/factcheck/explorer) – Search tool for fact-checks from trusted sources.
+- [UserSearch](https://usersearch.com/) – Username, email and phone research for investigators, combining premium data sources in one platform. Results are leads to corroborate; some username checks need no account, while full access requires an account and premium data is paid.
 
 ## Legal & Safety Resources
 
