@@ -60,6 +60,8 @@ Journalism is essential for democracy, holding power to account, and informing t
 - [The Data Journalism Handbook](https://datajournalismhandbook.org/) – Open guide to data journalism.
 - [OpenNews](https://opennews.org/) – Connects developers and journalists through code, design, and community.
 
+- [Saudi Arabia AI Statistics 2026](https://saudiwe.com/data/) – Open dataset of 19 official indicators on AI adoption in Saudi Arabia (SDAIA, GASTAT, Ministry of Commerce) for data reporting; CSV/JSON, CC BY 4.0.
+
 ## Digital & Online Journalism
 
 - [Tow Center for Digital Journalism](https://www.cjr.org/tow_center/) – Columbia University's research on digital journalism.
