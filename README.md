@@ -93,6 +93,7 @@ Journalism is essential for democracy, holding power to account, and informing t
 - [News API](https://newsapi.org/) – Aggregates headlines and articles from major news outlets.
 - [Mediastack](https://mediastack.com/) – Real-time, REST-based news delivery API.
 - [NY Times Developer Network](https://developer.nytimes.com/) – APIs for accessing articles, archives, comments, and more.
+- [OffMedian Daily Digest](https://offmedian.com/daily) — Groups public X posts by story and links to the original posts for reporters to review.
 
 ## Open Source Projects
 
