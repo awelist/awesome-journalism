@@ -80,6 +80,7 @@ Journalism is essential for democracy, holding power to account, and informing t
 - [FactCheck.org](https://www.factcheck.org/) – Nonprofit project of the Annenberg Public Policy Center.
 - [Google Fact Check Explorer](https://toolbox.google.com/factcheck/explorer) – Search tool for fact-checks from trusted sources.
 - [UserSearch](https://usersearch.com/) – Username, email and phone research for investigators, combining premium data sources in one platform. Results are leads to corroborate; some username checks need no account, while full access requires an account and premium data is paid.
+- [Unsaid](https://unsaid.click/go/awesome-journalism/) – Chrome and Firefox extension that shows, next to a YouTube video, what it claims, whether each claim is backed by a source, and the interests at stake. Automated AI analysis of the captions, to be double-checked; free tier and paid plan.
 
 ## Legal & Safety Resources
 
