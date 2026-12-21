@@ -85,6 +85,7 @@ Journalism is essential for democracy, holding power to account, and informing t
 
 - [Digital Security for Journalists (CPJ)](https://cpj.org/resources/digital-security/) – Digital safety tips and guides for journalists.
 - [Electronic Frontier Foundation (EFF)](https://www.eff.org/issues/journalists) – Digital rights, security, and privacy tools for reporters.
+- [f\*ck_data_brokers](https://databrokers.dev/) – Local, MIT-licensed Python tool for drafting, sending, tracking, and following up on data-broker deletion and opt-out requests; it does not find exposed profiles or independently verify deletion.
 - [Access Now](https://www.accessnow.org/) – Advocacy group defending digital rights globally.
 - [Reporters Committee for Freedom of the Press](https://www.rcfp.org/) – Legal support and resources for journalists in the U.S.
 
