@@ -74,6 +74,7 @@ Journalism is essential for democracy, holding power to account, and informing t
 
 ## Fact-Checking & Verification
 
+- [AI VERIFY](https://verify.aiinfralab.dev/en/) – Free browser beta for checking selected quotes, numeric fields and dates against supplied source text; it does not establish factual truth or semantic support.
 - [Snopes](https://www.snopes.com/) – Debunks myths, misinformation, and urban legends.
 - [MyOSINT Username Search Research](https://www.myosintapp.com/research/) – Recorded examples, methods, and downloadable data for verifying public profile leads, including a classroom exercise on ambiguous HTTP responses.
 - [PolitiFact](https://www.politifact.com/) – Fact-checks political statements and claims.
