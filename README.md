@@ -59,6 +59,7 @@ Journalism is essential for democracy, holding power to account, and informing t
 - [DataJournalism.com](https://datajournalism.com/) – Resources and tools for data-driven storytelling.
 - [The Data Journalism Handbook](https://datajournalismhandbook.org/) – Open guide to data journalism.
 - [OpenNews](https://opennews.org/) – Connects developers and journalists through code, design, and community.
+- [RosterIndex](https://rosterindex.com/) – Free research site with estimated team-level college football and men's basketball player budgets, revenue-sharing figures, and transfer portal tracking, with published methodology.
 
 ## Digital & Online Journalism
 
