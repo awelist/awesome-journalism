@@ -98,6 +98,7 @@ Journalism is essential for democracy, holding power to account, and informing t
 
 - [Source](https://source.opennews.org/en-US/) – A community and code resource hub for newsroom developers.
 - [DocumentCloud](https://www.documentcloud.org/) – Platform for analyzing and publishing primary source documents.
+- [Sophon PDF Redaction Leak Checker](https://sophon-llc.github.io/office-pdf-local-fidelity-benchmark/) – MIT-licensed, zero-upload browser tool and offline CLI for checking FOIA and source PDFs for failed black-box redactions, residual metadata, and incremental-save history before publication.
 - [TimelineJS](https://timeline.knightlab.com/) – Create interactive, visually rich timelines using Google Sheets.
 - [StoryMapJS](https://storymap.knightlab.com/) – Create interactive stories with maps and multimedia elements.
 
