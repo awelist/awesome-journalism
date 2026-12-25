@@ -90,6 +90,7 @@ Journalism is essential for democracy, holding power to account, and informing t
 
 ## News APIs & Tools
 
+- [NeutralWire](https://neutralwire.org/) – Free, open-source news site with a public feed API (/api/v1/feed) and RSS feed (/feed.xml) that groups the same story across left, centre and right outlets.
 - [News API](https://newsapi.org/) – Aggregates headlines and articles from major news outlets.
 - [Mediastack](https://mediastack.com/) – Real-time, REST-based news delivery API.
 - [NY Times Developer Network](https://developer.nytimes.com/) – APIs for accessing articles, archives, comments, and more.
