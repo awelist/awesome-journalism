@@ -98,6 +98,7 @@ Journalism is essential for democracy, holding power to account, and informing t
 
 - [Source](https://source.opennews.org/en-US/) – A community and code resource hub for newsroom developers.
 - [DocumentCloud](https://www.documentcloud.org/) – Platform for analyzing and publishing primary source documents.
+- [Local Gov Audit Kit](https://github.com/TaxDollarWatch/local-gov-audit-kit) – MIT-licensed toolkit for local investigative reporting on government spending, with a public-records playbook, request templates, source-verification guidance, and reproducible Python checks.
 - [TimelineJS](https://timeline.knightlab.com/) – Create interactive, visually rich timelines using Google Sheets.
 - [StoryMapJS](https://storymap.knightlab.com/) – Create interactive stories with maps and multimedia elements.
 
