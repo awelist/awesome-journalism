@@ -81,6 +81,7 @@ Journalism is essential for democracy, holding power to account, and informing t
 - [Google Fact Check Explorer](https://toolbox.google.com/factcheck/explorer) – Search tool for fact-checks from trusted sources.
 - [UserSearch](https://usersearch.com/) – Username, email and phone research for investigators, combining premium data sources in one platform. Results are leads to corroborate; some username checks need no account, while full access requires an account and premium data is paid.
 - [The Octopus Files Open Records Search](https://mcp.theoctopusfiles.com/preview) – Free keyword search over declassified government records (FBI Jimmy Hoffa file, Canada's Project Second Storey UFO files, Black Dahlia case files, Pentagon PURSUE UAP releases, Presidential Library UAP records). Every hit gives the source PDF and page, so a quote can be checked against the original record. No sign-up.
+- [OneTime](https://onetime-verify.io/) – Free iPhone and Android camera app that adds a signed record of when and on which device each photo or video was captured, so an original file can be checked later in a browser without an account. Covers only media captured with the app; it is not an AI detector.
 
 ## Legal & Safety Resources
 
