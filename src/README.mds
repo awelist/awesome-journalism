@@ -1,41 +1,101 @@
-doc "Awesome Name" {
+doc "Awesome Journalism" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
-    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
-    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
-    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
-    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
+    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/brandonhimpfen/awesome-lists"),
+    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/brandonhimpfen/support"),
+    custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/brandonhimpfen"),
+    custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/brandonhimpfen"),
+    custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/brandonhimpfen"),
+    custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/ListsAwesome"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of high-quality tools, resources, and organizations for professional, investigative, data, and digital journalism.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
-  |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | Journalism is essential for democracy, holding power to account, and informing the public. This list is intended for journalists, media professionals, students, and anyone passionate about reporting, storytelling, and media innovation.
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
-    |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+  section "General Resources" {
+    | - [Nieman Lab](https://www.niemanlab.org/) – Reporting on journalism innovation and the future of news.
+    | - [Journalist’s Resource](https://journalistsresource.org/) – Research summaries for journalists from Harvard’s Shorenstein Center.
+    | - [Poynter Institute](https://www.poynter.org/) – Journalism education, ethics, and media literacy training.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
-    }
+  section "Courses & Learning" {
+    | - [Knight Center for Journalism in the Americas](https://journalismcourses.org/) – Free and low-cost online journalism courses.
+    | - [Coursera – Journalism Courses](https://www.coursera.org/courses?query=journalism) – Various journalism topics from leading institutions.
+    | - [BBC Academy](https://www.bbc.co.uk/academy) – Training for journalists on storytelling, ethics, and reporting.
+  }
+
+  section "Organizations & Associations" {
+    | - [International Center for Journalists (ICFJ)](https://www.icfj.org/) – Supports early-career and veteran journalists with training and fellowships.
+    | - [Committee to Protect Journalists (CPJ)](https://cpj.org/) – Defends journalists' rights to report the news safely and without fear.
+    | - [Reporters Without Borders (RSF)](https://rsf.org/en) – Advocates for press freedom and tracks censorship worldwide.
+    | - [Society of Professional Journalists (SPJ)](https://www.spj.org/) – Promotes high standards and ethical behavior in journalism.
+    | - [Investigative Reporters and Editors (IRE)](https://www.ire.org/) – Supports investigative journalism through training and networking.
+  }
+
+  section "Investigative Journalism" {
+    | - [The Intercept](https://theintercept.com/) – Investigative journalism on power and accountability.
+    | - [ProPublica](https://www.propublica.org/) – Nonprofit newsroom for investigative journalism.
+    | - [Global Investigative Journalism Network (GIJN)](https://gijn.org/) – International association of investigative journalists and organizations.
+    | - [Center for Investigative Reporting – Reveal](https://revealnews.org/) – Produces investigative reporting and radio storytelling.
+  }
+
+  section "Data Journalism" {
+    | - [DataJournalism.com](https://datajournalism.com/) – Resources and tools for data-driven storytelling.
+    | - [The Data Journalism Handbook](https://datajournalismhandbook.org/) – Open guide to data journalism.
+    | - [OpenNews](https://opennews.org/) – Connects developers and journalists through code, design, and community.
+  }
+
+  section "Digital & Online Journalism" {
+    | - [Tow Center for Digital Journalism](https://www.cjr.org/tow_center/) – Columbia University's research on digital journalism.
+    | - [First Draft](https://firstdraftnews.org/) – Resources on verifying online content and tackling disinformation.
+    | - [Medium’s OneZero](https://onezero.medium.com/) – Stories on tech and its impact on society and journalism.
+  }
+
+  section "Media Ethics & Press Freedom" {
+    | - [Ethical Journalism Network](https://ethicaljournalismnetwork.org/) – Promotes standards of integrity and ethical journalism.
+    | - [UNESCO: Journalism and Press Freedom](https://en.unesco.org/themes/fostering-freedom-expression) – International frameworks and reports.
+    | - [Freedom of the Press Index (RSF)](https://rsf.org/en/index) – Annual ranking of countries by press freedom levels.
+  }
+
+  section "Fact-Checking & Verification" {
+    | - [Snopes](https://www.snopes.com/) – Debunks myths, misinformation, and urban legends.
+    | - [MyOSINT Username Search Research](https://www.myosintapp.com/research/) – Recorded examples, methods, and downloadable data for verifying public profile leads, including a classroom exercise on ambiguous HTTP responses.
+    | - [PolitiFact](https://www.politifact.com/) – Fact-checks political statements and claims.
+    | - [FactCheck.org](https://www.factcheck.org/) – Nonprofit project of the Annenberg Public Policy Center.
+    | - [Google Fact Check Explorer](https://toolbox.google.com/factcheck/explorer) – Search tool for fact-checks from trusted sources.
+    | - [UserSearch](https://usersearch.com/) – Username, email and phone research for investigators, combining premium data sources in one platform. Results are leads to corroborate; some username checks need no account, while full access requires an account and premium data is paid.
+    | - [The Octopus Files Open Records Search](https://mcp.theoctopusfiles.com/preview) – Free keyword search over declassified government records (FBI Jimmy Hoffa file, Canada's Project Second Storey UFO files, Black Dahlia case files, Pentagon PURSUE UAP releases, Presidential Library UAP records). Every hit gives the source PDF and page, so a quote can be checked against the original record. No sign-up.
+  }
+
+  section "Legal & Safety Resources" {
+    | - [Digital Security for Journalists (CPJ)](https://cpj.org/resources/digital-security/) – Digital safety tips and guides for journalists.
+    | - [Electronic Frontier Foundation (EFF)](https://www.eff.org/issues/journalists) – Digital rights, security, and privacy tools for reporters.
+    | - [Access Now](https://www.accessnow.org/) – Advocacy group defending digital rights globally.
+    | - [Reporters Committee for Freedom of the Press](https://www.rcfp.org/) – Legal support and resources for journalists in the U.S.
+  }
+
+  section "News APIs & Tools" {
+    | - [News API](https://newsapi.org/) – Aggregates headlines and articles from major news outlets.
+    | - [Mediastack](https://mediastack.com/) – Real-time, REST-based news delivery API.
+    | - [NY Times Developer Network](https://developer.nytimes.com/) – APIs for accessing articles, archives, comments, and more.
+  }
+
+  section "Open Source Projects" {
+    | - [Source](https://source.opennews.org/en-US/) – A community and code resource hub for newsroom developers.
+    | - [DocumentCloud](https://www.documentcloud.org/) – Platform for analyzing and publishing primary source documents.
+    | - [TimelineJS](https://timeline.knightlab.com/) – Create interactive, visually rich timelines using Google Sheets.
+    | - [StoryMapJS](https://storymap.knightlab.com/) – Create interactive stories with maps and multimedia elements.
   }
 
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - **[Awesome Human Rights](https://github.com/brandonhimpfen/awesome-human-rights)** – Curated resources on global human rights issues.
+    | - **[Awesome Climate Change](https://github.com/brandonhimpfen/awesome-climate-change)** – High-quality climate change datasets, tools, and projects.
+    | - **[Awesome Political Science](https://github.com/brandonhimpfen/awesome-political-science)** – Academic and open resources on politics and governance.
+    | - **[Awesome Open Science](https://github.com/brandonhimpfen/awesome-open-science)** – Tools and resources supporting scientific transparency and reproducibility.
   }
 
   section "Contribute" {
@@ -45,17 +105,6 @@ doc "Awesome Name" {
   }
 
   section "License" {
-    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
+    | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/by-sa.svg)](http://creativecommons.org/licenses/by-sa/4.0/)
   }
 }
