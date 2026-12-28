@@ -94,6 +94,7 @@ Journalism is essential for democracy, holding power to account, and informing t
 - [News API](https://newsapi.org/) – Aggregates headlines and articles from major news outlets.
 - [Mediastack](https://mediastack.com/) – Real-time, REST-based news delivery API.
 - [NY Times Developer Network](https://developer.nytimes.com/) – APIs for accessing articles, archives, comments, and more.
+- [Panawe](https://panawe.com/en/for/journalists) – Transcribes uploaded interviews and press conferences with speaker labels and a timestamp on each line, for finding a quote and checking it against the recording. Free plan (3 hours a month, first 10 minutes of each file) and paid plans; files are processed online.
 
 ## Open Source Projects
 
