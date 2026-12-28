@@ -81,6 +81,7 @@ Journalism is essential for democracy, holding power to account, and informing t
 - [Google Fact Check Explorer](https://toolbox.google.com/factcheck/explorer) – Search tool for fact-checks from trusted sources.
 - [UserSearch](https://usersearch.com/) – Username, email and phone research for investigators, combining premium data sources in one platform. Results are leads to corroborate; some username checks need no account, while full access requires an account and premium data is paid.
 - [The Octopus Files Open Records Search](https://mcp.theoctopusfiles.com/preview) – Free keyword search over declassified government records (FBI Jimmy Hoffa file, Canada's Project Second Storey UFO files, Black Dahlia case files, Pentagon PURSUE UAP releases, Presidential Library UAP records). Every hit gives the source PDF and page, so a quote can be checked against the original record. No sign-up.
+- [twtData Twitter Bot Checker](https://twtdata.com/bot-detector/) – Audits the followers of a public X (Twitter) account and scores each one 0-100 as real, suspicious or likely fake, with the reasons for each flag and a CSV of flagged accounts. Paid per audit.
 
 ## Legal & Safety Resources
 
