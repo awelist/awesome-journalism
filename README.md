@@ -2,7 +2,7 @@
 
 
 
-[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/brandonhimpfen/awesome-lists) [![Support Open Work](https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github)](https://github.com/brandonhimpfen/support) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/brandonhimpfen) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/brandonhimpfen) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/brandonhimpfen) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/ListsAwesome) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
+[![Awesome Lists](https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg)](https://github.com/awelist/awesome) [![GitHub Sponsor](https://srv-cdn.himpfen.io/badges/github/github-flat.svg)](https://github.com/sponsors/awelist) [![Buy Me a Coffee](https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg)](https://buymeacoffee.com/awesomelists) [![Ko-Fi](https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg)](https://ko-fi.com/awesomelists) [![X](https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg)](https://x.com/awelist) [![Facebook](https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg)](https://www.facebook.com/awesomelists) [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ)
 
 > A curated list of high-quality tools, resources, and organizations for professional, investigative, data, and digital journalism.
 
@@ -92,7 +92,7 @@ Journalism is essential for democracy, holding power to account, and informing t
 - [News API](https://newsapi.org/) – Aggregates headlines and articles from major news outlets.
 - [Mediastack](https://mediastack.com/) – Real-time, REST-based news delivery API.
 - [NY Times Developer Network](https://developer.nytimes.com/) – APIs for accessing articles, archives, comments, and more.
-- [OffMedian Daily Digest](https://offmedian.com/daily) - Daily digest of curated public X posts grouped into storylines, with contributing-account counts, links to original posts, an issue archive, and RSS and JSON feeds.
+- [OffMedian Daily Digest](https://offmedian.com/daily) — Daily digest of curated public X posts grouped into storylines, with contributing-account counts, links to original posts, an issue archive, and RSS and JSON feeds.
 
 ## Open Source Projects
 
@@ -103,10 +103,10 @@ Journalism is essential for democracy, holding power to account, and informing t
 
 ## Related Awesome Lists
 
-- **[Awesome Human Rights](https://github.com/brandonhimpfen/awesome-human-rights)** – Curated resources on global human rights issues.
-- **[Awesome Climate Change](https://github.com/brandonhimpfen/awesome-climate-change)** – High-quality climate change datasets, tools, and projects.
-- **[Awesome Political Science](https://github.com/brandonhimpfen/awesome-political-science)** – Academic and open resources on politics and governance.
-- **[Awesome Open Science](https://github.com/brandonhimpfen/awesome-open-science)** – Tools and resources supporting scientific transparency and reproducibility.
+- [Awesome Human Rights](https://github.com/awelist/awesome-human-rights) – Curated resources on global human rights issues.
+- [Awesome Climate Change](https://github.com/awelist/awesome-climate-change) – High-quality climate change datasets, tools, and projects.
+- [Awesome Political Science](https://github.com/awelist/awesome-political-science) – Academic and open resources on politics and governance.
+- [Awesome Open Science](https://github.com/awelist/awesome-open-science) – Tools and resources supporting scientific transparency and reproducibility.
 
 ## Contribute
 
